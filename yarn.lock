@@ -6191,11 +6191,11 @@ __metadata:
   linkType: hard
 
 "systeminformation@npm:^5.22.11":
-  version: 5.33.14
-  resolution: "systeminformation@npm:5.33.14"
+  version: 5.33.43
+  resolution: "systeminformation@npm:5.33.43"
   bin:
     systeminformation: lib/cli.js
-  checksum: 10c0/fa9464bd85c7fb36d0a95abbdfaa93bc60dd9dd533b4839f46c603c0ee7c53cc361e4f3ebfda2373c7d8c875fadae796f08cd7faa0adccf358b95f55980b4ef2
+  checksum: 10c0/1a9a9cc58f709595290ff52b7adb537c86c95e118f0ab0f536d782ba714a9a5628ca6b53b5aee076b8d125e0029397c2727743cf76b9dc71e3fc9ef3ab88d5c6
   conditions: (os=darwin | os=linux | os=win32 | os=freebsd | os=openbsd | os=netbsd | os=sunos | os=android)
   languageName: node
   linkType: hard
